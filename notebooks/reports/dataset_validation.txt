@@ -1,0 +1,50 @@
+GAMING CHURN PREDICTION - DATASET VALIDATION REPORT
+============================================================
+
+1. DATASET OVERVIEW
+   Total Rows: 40,034
+   Total Columns: 14
+
+2. COLUMNS LIST
+   - PlayerID
+   - Age
+   - Gender
+   - Location
+   - GameGenre
+   - PlayTimeHours
+   - InGamePurchases
+   - GameDifficulty
+   - SessionsPerWeek
+   - AvgSessionDurationMinutes
+   - PlayerLevel
+   - AchievementsUnlocked
+   - EngagementLevel
+   - churn
+
+3. ENGAGEMENT LEVEL DISTRIBUTION
+   Medium: 19,374 (48.39%)
+   High: 10,336 (25.82%)
+   Low: 10,324 (25.79%)
+
+4. CHURN LABEL DISTRIBUTION
+   Active (0): 29,710 (74.21%)
+   Churned (1): 10,324 (25.79%)
+
+5. DATA TYPES
+   PlayerID: int64
+   Age: int64
+   Gender: object
+   Location: object
+   GameGenre: object
+   PlayTimeHours: float64
+   InGamePurchases: int64
+   GameDifficulty: object
+   SessionsPerWeek: int64
+   AvgSessionDurationMinutes: int64
+   PlayerLevel: int64
+   AchievementsUnlocked: int64
+   EngagementLevel: object
+   churn: int64
+
+6. MISSING VALUES PER COLUMN
+   No missing values found!

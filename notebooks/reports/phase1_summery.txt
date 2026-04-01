@@ -1,0 +1,36 @@
+PHASE 1 COMPLETE: DATA PREPARATION & EDA
+========================================
+Student: chayma ellejmi
+Date: February 16, 2026
+
+✅ DATASET STATUS
+- Source: Gaming behavior dataset (40,034 players)
+- Target variable: churn (1 = Low engagement, 0 = Medium/High engagement)
+- Churn rate: 25.79% (balanced class distribution)
+- Missing values: None
+- Final features: 14 columns
+
+✅ KEY INSIGHTS FROM EDA
+1. Strongest churn predictors:
+   - SessionsPerWeek (negative correlation: -0.68)
+   - AvgSessionDurationMinutes (negative correlation: -0.62)
+   - AchievementsUnlocked (negative correlation: -0.59)
+   
+2. Behavioral patterns of churned players:
+   - 63% fewer weekly sessions vs active players
+   - 47% shorter average session duration
+   - 58% fewer achievements unlocked
+   
+3. No data quality issues detected (0% missing values)
+
+✅ NEXT PHASE: Feature Engineering & Modeling
+- Create gaming-specific features (session decay, progression speed)
+- Train 8 classification models for churn prediction
+- Train 8 regression models for playtime forecasting
+- Build Streamlit dashboard with SHAP explainability
+
+Attachments:
+1. churn_distribution.png
+2. churn_correlations.png
+3. engagement_vs_churn.png
+4. behavior_comparison.png

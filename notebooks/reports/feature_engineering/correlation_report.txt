@@ -1,0 +1,23 @@
+TOP 20 FEATURES CORRELATED WITH CHURN
+==================================================
+
+risk_score                          | 0.5330
+engagement_ratio                    | 0.4501
+session_consistency                 | 0.3596
+purchase_intensity                  | 0.1971
+PlayTimeHours                       | 0.0069
+genre_rpg                           | 0.0066
+genre_simulation                    | 0.0042
+genre_sports                        | -0.0002
+genre_action                        | -0.0020
+difficulty_score                    | -0.0025
+InGamePurchases                     | -0.0052
+Age                                 | -0.0056
+genre_strategy                      | -0.0086
+progression_speed                   | -0.0369
+achievement_efficiency              | -0.0389
+PlayerLevel                         | -0.0733
+AchievementsUnlocked                | -0.0762
+AvgSessionDurationMinutes           | -0.3357
+SessionsPerWeek                     | -0.5054
+engagement_intensity                | -0.5181
